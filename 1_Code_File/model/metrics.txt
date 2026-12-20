@@ -1,0 +1,29 @@
+Training rows: 1727
+Test rows: 432
+Test accuracy: 82.64%
+Note: the data is synthetic, so accuracy on real resumes will differ.
+
+                              precision    recall  f1-score   support
+
+        AI / GenAI Developer       0.73      0.79      0.76        24
+           Android Developer       1.00      0.83      0.91        24
+           Backend Developer       0.62      0.54      0.58        24
+            Business Analyst       0.84      0.88      0.86        24
+              Cloud Engineer       0.89      1.00      0.94        24
+       Cybersecurity Analyst       1.00      0.88      0.93        24
+                Data Analyst       0.86      0.79      0.83        24
+              Data Scientist       0.95      0.88      0.91        24
+             DevOps Engineer       0.88      0.92      0.90        24
+Digital Marketing Specialist       0.96      1.00      0.98        24
+          Frontend Developer       0.69      0.75      0.72        24
+        Full Stack Developer       0.64      0.67      0.65        24
+                HR Executive       0.96      0.96      0.96        24
+              Java Developer       0.95      0.88      0.91        24
+   Machine Learning Engineer       0.81      0.71      0.76        24
+            Python Developer       0.60      0.88      0.71        24
+                 QA Engineer       0.74      0.71      0.72        24
+              UI/UX Designer       0.91      0.83      0.87        24
+
+                    accuracy                           0.83       432
+                   macro avg       0.84      0.83      0.83       432
+                weighted avg       0.84      0.83      0.83       432

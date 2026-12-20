@@ -1,0 +1,19 @@
+role,skills
+Data Analyst,Python;SQL;Excel;Pandas;Power BI;Statistics;Data Visualization
+Data Scientist,Python;Machine Learning;Statistics;Pandas;NumPy;Scikit-learn;SQL
+Machine Learning Engineer,Python;Machine Learning;TensorFlow;PyTorch;Scikit-learn;Docker;Git
+AI / GenAI Developer,Python;Generative AI;LLM;Prompt Engineering;REST API;Git
+Python Developer,Python;Django;Flask;SQL;REST API;Git
+Frontend Developer,HTML;CSS;JavaScript;React;TypeScript;Git
+Backend Developer,Java;Python;Node.js;SQL;REST API;Docker;Git
+Full Stack Developer,HTML;CSS;JavaScript;React;Node.js;MongoDB;SQL;Git
+Java Developer,Java;Spring Boot;SQL;Data Structures;OOP;Git
+Android Developer,Java;Kotlin;Android;XML;Firebase;Git
+DevOps Engineer,Linux;Docker;Kubernetes;AWS;CI/CD;Git
+Cloud Engineer,AWS;Azure;Linux;Networking;Docker;Terraform
+Cybersecurity Analyst,Networking;Linux;Cybersecurity;Python;SIEM
+UI/UX Designer,Figma;Wireframing;Prototyping;User Research;HTML;CSS
+QA Engineer,Testing;Selenium;Java;Python;SQL;Git
+Business Analyst,Excel;SQL;Communication;Power BI;Requirements Analysis
+Digital Marketing Specialist,SEO;Content Writing;Social Media;Google Analytics;Communication
+HR Executive,Recruitment;Communication;Teamwork;Excel;Onboarding

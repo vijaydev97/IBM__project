@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ResumeIQ - AI Resume Analyzer</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+
+  <header class="nav">
+    <div class="brand"><span class="logo">R</span> ResumeIQ</div>
+    <span class="pill" id="badge">Resume analysis</span>
+  </header>
+
+  <main>
+    <section id="intake">
+      <div class="hero-top">
+        <div class="hero-text">
+          <span class="tag">&#10024; Smart career insights</span>
+          <h1>Know the person<br><span class="grad">behind the resume.</span></h1>
+          <p class="lead">Upload a resume and get a clear profile, scores, skill insights and matching job roles.</p>
+          <div class="perks"><span>&#9889; Fast</span><span>&#127919; Job matching</span><span>&#128202; ATS score</span></div>
+        </div>
+        <div class="hero-art">
+          <img src="/img/hero.svg" alt="Illustration of a resume being reviewed" width="480" height="400">
+          <span class="sticker s1">&#128640; Get hired</span>
+          <span class="sticker s2">&#11088; Top skills</span>
+          <span class="sticker s3">&#128188; Dream job</span>
+        </div>
+      </div>
+
+      <form id="form" class="card upload">
+        <label id="drop" class="drop" for="file">
+          <input id="file" type="file" accept=".pdf,.docx,.txt,.md">
+          <span class="drop-icon">&#128196;</span>
+          <strong id="file-name">Drop your resume here</strong>
+          <small>or click to browse &middot; PDF, DOCX, TXT &middot; up to 10 MB</small>
+        </label>
+        <input id="role" class="field" type="text" maxlength="200" placeholder="Target job role (optional), e.g. Data Analyst">
+        <button id="submit" class="btn" type="submit" disabled>Analyze resume</button>
+        <p id="error" class="error" role="alert" hidden></p>
+        <p class="note" id="mode"></p>
+      </form>
+
+      <div class="features">
+        <div class="card feature"><span>&#129489;&#8205;&#128187;</span><h4>Candidate profile</h4><p>A quick picture of who the person is.</p></div>
+        <div class="card feature"><span>&#127942;</span><h4>Scores</h4><p>Overall and ATS readiness at a glance.</p></div>
+        <div class="card feature"><span>&#129517;</span><h4>Career paths</h4><p>Job roles that fit the skills found.</p></div>
+        <div class="card feature"><span>&#128161;</span><h4>Tips</h4><p>What to improve and questions to prepare.</p></div>
+      </div>
+    </section>
+
+    <section id="loading" class="loading" hidden aria-live="polite">
+      <img class="robot" src="/img/robot.svg" alt="" width="160" height="160">
+      <div class="spinner"></div>
+      <h2>Reading the resume&hellip;</h2>
+      <p>This can take up to a minute.</p>
+    </section>
+
+    <section id="report" hidden></section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
